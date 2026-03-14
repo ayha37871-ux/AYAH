@@ -1,0 +1,130 @@
+body {
+    font-family: 'KawtharFont' sans-serif;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: rgb(248, 243, 225);
+}
+@media (max-width: 768px) {
+    body{
+        font-size: 16px;
+    }
+    .prent{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .child{
+        flex: 1 1 300px;
+    }
+}
+@media (max-width: 480px){
+    body{
+        font-size: 14px;
+    }
+    .prent{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .child{
+        flex: 1 1 300px;
+    }
+}
+.navbar {
+    background-color: rgb(174, 183, 132);
+    padding: 0 30px;
+}
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar li {
+    position: relative;
+}
+
+.navbar a {
+    color: #ffffff;
+    padding: 18px 20px;
+    text-decoration: none;
+    display: block;
+}
+
+.navbar a:hover {
+    color: #aeb784;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background: rgb(248, 243, 225);
+    width: 900px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.dropdown-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.dropdown-item {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.dropdown-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.dropdown-item:hover img {
+    transform: scale(1.1);
+}
+.dropdown-item span {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    color: rgb(65, 67, 27);
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+h1{
+    color: rgb(65, 67, 27);
+    font-size: 75px;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+    /* margin-left: 500px; */
+    font-family: 'KawtharFont';
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+video{
+    float: left;
+}
+@font-face{
+    font-family: 'KawtharFont';
+    src: url('الصور/RTL-Kawthar-Regular.ttf') format(truetype);
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+    
